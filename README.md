@@ -15,7 +15,7 @@
 <p align="center">
   <a href="README.md"><img src="assets/badges/english.svg" alt="English" height="24"></a>
   <a href="README.zh-CN.md"><img src="assets/badges/chinese.svg" alt="中文" height="24"></a>
-  <a href="https://github.com/amos689"><img src="assets/badges/github.svg" alt="GitHub: amos689" height="24"></a>
+  <a href="https://github.com/Fanglei-Liu"><img src="assets/badges/github.svg" alt="GitHub: Fanglei-Liu" height="24"></a>
   <a href="mailto:1297289742@qq.com"><img src="assets/badges/email.svg" alt="Email: 1297289742@qq.com" height="24"></a>
 </p>
 
@@ -30,7 +30,7 @@ I explore how to make AI outputs easier to verify, from evidence-grounded retrie
 - 🧠 **Research:** Trustworthy AI · RAG & Knowledge Graphs · LLM Evaluation
 - 🌱 **Applications:** AI-assisted Testing · Data Quality · Human–AI Evaluation
 - 🧰 **Engineering:** Python & SQL · React Interfaces · Reproducible Research Workflows
-- ❤️ **Open source:** [Academic Figure Generator](https://github.com/amos689/Academic-Figure-Generator-OpenAI), [paper-preflight](https://github.com/amos689/paper-preflight), and [PaperDelta](https://github.com/amos689/paperdelta)
+- ❤️ **Open source:** [Academic Figure Generator](https://github.com/Fanglei-Liu/Academic-Figure-Generator-OpenAI), [paper-preflight](https://github.com/Fanglei-Liu/paper-preflight), and [PaperDelta](https://github.com/Fanglei-Liu/paperdelta)
 
 ---
 
