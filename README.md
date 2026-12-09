@@ -16,7 +16,7 @@
   <a href="README.md"><img src="assets/badges/english.svg" alt="English" height="24"></a>
   <a href="README.zh-CN.md"><img src="assets/badges/chinese.svg" alt="中文" height="24"></a>
   <a href="https://github.com/Fanglei-Liu"><img src="assets/badges/github.svg" alt="GitHub: Fanglei-Liu" height="24"></a>
-  <a href="mailto:1297289742@qq.com"><img src="assets/badges/email.svg" alt="Email: 1297289742@qq.com" height="24"></a>
+  <a href="mailto:Fanglei.Liu@outlook.com"><img src="assets/badges/email.svg" alt="Email: Fanglei.Liu@outlook.com" height="24"></a>
 </p>
 
 ---
